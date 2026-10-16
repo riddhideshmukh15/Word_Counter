@@ -1,31 +1,54 @@
-# Word Counter
+# Word Counter 📝
 
-A simple Python program that counts the number of words, characters, spaces, and sentences in a given text.
+## About the Project
+Word Counter is a simple Python project that analyzes user-entered text and displays useful text statistics. It is a beginner-friendly project created to practise Python strings, loops, conditions, and built-in functions.
 
 ## Features
-
-* Counts total words
-* Counts total characters
-* Counts characters without spaces
-* Counts spaces
-* Counts sentences
+- Count total words
+- Count total characters
+- Count characters without spaces
+- Count spaces
+- Count sentences
+- Count vowels
+- Count consonants
+- Find the longest word
+- Display the length of the longest word
 
 ## Technologies Used
+- Python
 
-* Python 3.x
+## Sample Output
 
-## How to Run
+```text
+===== WORD COUNTER =====
+Enter your text: Hello world! Learning Python is interesting.
 
-1. Make sure Python is installed on your computer.
-2. Open the project folder in Command Prompt or VS Code.
-3. Run:
-
-```bash
-python word_counter.py
+===== RESULT =====
+Words: 6
+Characters: 45
+Characters without spaces: 40
+Spaces: 5
+Sentences: 2
+Vowels: 13
+Consonants: 24
+Longest word: interesting
+Length of longest word: 11
 ```
 
-4. Enter your text when prompted.
+*Note: Output statistics depend on the entered text.*
+
+## Learning Outcomes
+- Understanding Python strings
+- Using `split()` and `count()`
+- Working with loops and conditional statements
+- Counting vowels and consonants
+- Finding the longest word using `max()`
+
+## Future Improvements
+- Add an option to check another text
+- Count the most frequently used word
+- Save results to a text file
+- Create a graphical user interface
 
 ## Author
-
 Riddhi Deshmukh
