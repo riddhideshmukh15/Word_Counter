@@ -28,6 +28,10 @@ if words:
     longest_word = max(words, key=len)
 else:
     longest_word = "No words entered"
+if words:
+    shortest_word=min(words,key=len)
+else:
+    shortest_word="no words entered"
 
 print("\n===== RESULT =====")
 print("Words:", word_count)
@@ -38,6 +42,7 @@ print("Sentences:", sentences)
 print("Vowels:", vowels)
 print("Consonants:", consonants)
 print("Longest word:", longest_word)
+print("shortest word:",shortest_word)
 
 if words:
     print("Length of longest word:", len(longest_word))
