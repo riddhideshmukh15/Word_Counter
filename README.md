@@ -52,4 +52,4 @@ The purpose of this project is to practise Python programming and improve unders
 
 ## Author
 
-Riddhi Deshmukh
+**Riddhi Deshmukh**
