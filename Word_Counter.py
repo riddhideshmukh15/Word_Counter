@@ -51,6 +51,7 @@ while True:
 
     print("\n===== MENU =====")
     print("1. Count text again")
+    print("2. Exit")
     
 
     choice = input("Enter your choice: ")
@@ -58,6 +59,9 @@ while True:
     if choice == "1":
         continue
 
-    
+    elif choice == "2":
+        print("Thank you for using Word Counter!")
+        break
+
     else:
         print("Invalid choice! Please try again.")
